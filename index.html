@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mental Health Crisis Response Test</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #0a0f24; /* dark navy black */
+        color: #dce3f5;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #4b78ff; /* navy blue highlight */
+    }
+    .question {
+        background: #11182f;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border-left: 4px solid #4b78ff;
+    }
+    button {
+        background: #4b78ff;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+    button:hover {
+        background: #355ee6;
+    }
+    #result {
+        margin-top: 20px;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        color: #7ba6ff;
+    }
+</style>
+</head>
+<body>
+
+<h1>Mental Health Crisis Response Test</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<p><strong>1.</strong> You arrive to a call for a male acting erratically outside a store. He is pacing, sweating heavily, and repeatedly saying, “They’re coming to kill me.” He is not holding a weapon and is several feet away.<br><br>
+What is the MOST appropriate first action?</p>
+<label><input type="radio" name="q1" value="A"> A. Immediately handcuff him</label><br>
+<label><input type="radio" name="q1" value="B"> B. Use calm tone, introduce yourself, and ask what he sees or hears</label><br>
+<label><input type="radio" name="q1" value="C"> C. Order him to stop talking</label><br>
+<label><input type="radio" name="q1" value="D"> D. Move in quickly to restrain him</label>
+</div>
+
+<div class="question">
+<p><strong>2.</strong> A woman with autism is sitting on the sidewalk rocking back and forth, covering her ears, and screaming. Fire trucks are nearby with flashing lights. She is not violent.<br><br>
+What should you do first?</p>
+<label><input type="radio" name="q2" value="A"> A. Turn off lights/sirens and reduce sensory stimulation</label><br>
+<label><input type="radio" name="q2" value="B"> B. Use loud verbal commands</label><br>
+<label><input type="radio" name="q2" value="C"> C. Pull her to her feet</label><br>
+<label><input type="radio" name="q2" value="D"> D. Threaten to detain her</label>
+</div>
+
+<div class="question">
+<p><strong>3.</strong> A man in a bipolar manic episode is pacing and trying to approach traffic while saying he feels “invincible.”<br><br>
+Which tactic is BEST?</p>
+<label><input type="radio" name="q3" value="A"> A. Physically block him immediately</label><br>
+<label><input type="radio" name="q3" value="B"> B. Match his energy</label><br>
+<label><input type="radio" name="q3" value="C"> C. Use calm, slow communication and maintain distance</label><br>
+<label><input type="radio" name="q3" value="D"> D. Ignore his statements</label>
+</div>
+
+<div class="question">
+<p><strong>4.</strong> You encounter an elderly male wandering in pajamas in winter. He cannot state his name, address, or the current year.<br><br>
+What condition is MOST likely?</p>
+<label><input type="radio" name="q4" value="A"> A. PTSD</label><br>
+<label><input type="radio" name="q4" value="B"> B. Dementia or Alzheimer’s</label><br>
+<label><input type="radio" name="q4" value="C"> C. Autism</label><br>
+<label><input type="radio" name="q4" value="D"> D. Low blood sugar only</label>
+</div>
+
+<div class="question">
+<p><strong>5.</strong> A special-needs adult falsely confesses to shoplifting although video proves otherwise.<br><br>
+What is the correct response?</p>
+<label><input type="radio" name="q5" value="A"> A. Accept the confession</label><br>
+<label><input type="radio" name="q5" value="B"> B. Ask more detailed questions</label><br>
+<label><input type="radio" name="q5" value="C"> C. Recognize false confession risk and stop questioning</label><br>
+<label><input type="radio" name="q5" value="D"> D. Charge him anyway</label>
+</div>
+
+<div class="question">
+<p><strong>6.</strong> A PTSD veteran hears a car backfire, drops to the ground, and screams as if under attack.<br><br>
+What should you avoid?</p>
+<label><input type="radio" name="q6" value="A"> A. Approaching from the side</label><br>
+<label><input type="radio" name="q6" value="B"> B. Loud verbal commands</label><br>
+<label><input type="radio" name="q6" value="C"> C. Using clear, short phrases</label><br>
+<label><input type="radio" name="q6" value="D"> D. Giving reassurance</label>
+</div>
+
+<div class="question">
+<p><strong>7.</strong> A subject is experiencing excited delirium (extreme agitation, sweating, incoherent speech).<br><br>
+What is the PRIORITY?</p>
+<label><input type="radio" name="q7" value="A"> A. Taser immediately</label><br>
+<label><input type="radio" name="q7" value="B"> B. Officer safety + rapid EMS involvement</label><br>
+<label><input type="radio" name="q7" value="C"> C. Wait and observe</label><br>
+<label><input type="radio" name="q7" value="D"> D. Argue with them</label>
+</div>
+
+<div class="question">
+<p><strong>8.</strong> Someone with schizophrenia is whispering to unseen people and holding a screwdriver. He looks paranoid but not aggressive.<br><br>
+Best tactic?</p>
+<label><input type="radio" name="q8" value="A"> A. Tell him voices aren’t real</label><br>
+<label><input type="radio" name="q8" value="B"> B. Move quickly to grab screwdriver</label><br>
+<label><input type="radio" name="q8" value="C"> C. Create distance, speak slowly, ask permission before moving</label><br>
+<label><input type="radio" name="q8" value="D"> D. Make fun of the hallucinations</label>
+</div>
+
+<div class="question">
+<p><strong>9.</strong> A nonverbal teen with autism keeps trying to walk away and flaps his hands when approached.<br><br>
+What is the safest approach?</p>
+<label><input type="radio" name="q9" value="A"> A. Assume resisting arrest</label><br>
+<label><input type="radio" name="q9" value="B"> B. Use physical force</label><br>
+<label><input type="radio" name="q9" value="C"> C. Use visual cues and give space</label><br>
+<label><input type="radio" name="q9" value="D"> D. Yell instructions</label>
+</div>
+
+<div class="question">
+<p><strong>10.</strong> A suicidal subject says: “I already made up my mind.” He is sitting still and not actively harming himself.<br><br>
+What should you do FIRST?</p>
+<label><input type="radio" name="q10" value="A"> A. Tell him suicide is illegal</label><br>
+<label><input type="radio" name="q10" value="B"> B. Express empathy and begin active listening</label><br>
+<label><input type="radio" name="q10" value="C"> C. Restrain him immediately</label><br>
+<label><input type="radio" name="q10" value="D"> D. Pretend to agree</label>
+</div>
+
+<button type="button" onclick="gradeQuiz()">Submit Answers</button>
+
+</form>
+
+<div id="result"></div>
+
+<script>
+function gradeQuiz() {
+    const answers = {
+        q1: "B",
+        q2: "A",
+        q3: "C",
+        q4: "B",
+        q5: "C",
+        q6: "B",
+        q7: "B",
+        q8: "C",
+        q9: "C",
+        q10: "B"
+    };
+
+    let score = 0;
+    let total = 10;
+    let message = "";
+
+    for (let q in answers) {
+        let selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) {
+            score++;
+        } else {
+            message += `<p>Question ${q.replace("q","")}: Correct answer is <strong>${answers[q]}</strong></p>`;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+        `<p>Your Score: <strong>${score}/${total}</strong></p>` + message;
+}
+</script>
+
+</body>
+</html>
